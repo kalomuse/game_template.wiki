@@ -1,3 +1,4 @@
+```html
 //------------------创建游戏---------------
 // 画布wh
 // renderer:渲染方式, Phaser.CANVAS,Phaser.WEBGL,Phaser.AUTO
@@ -133,3 +134,4 @@ function state(game) {
 		game.add.image(game.width / 2, game.height / 2, 'jiqimao').anchor.set(0.5, 0.5);
 	}
 }
+```
